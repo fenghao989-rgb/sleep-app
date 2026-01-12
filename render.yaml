@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: sleep-app-backend
+    env: docker
+    plan: free
+    dockerfilePath: ./server_dart/Dockerfile
+    rootDir: .
+    autoDeploy: true
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: 3000
+      - key: PUBLIC_BASE_URL
+        sync: false

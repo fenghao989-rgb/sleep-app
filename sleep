@@ -1,0 +1,5 @@
+npm create vite@latest shui-le-ma -- --template vue
+cd shui-le-ma
+npm install
+npm install vant axios
+npm run dev
