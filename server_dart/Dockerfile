@@ -7,7 +7,6 @@ RUN dart pub get
 
 # Copy only the server sources (avoid copying the whole repo)
 COPY server_dart/bin ./bin
-COPY server_dart/lib ./lib
 
 RUN dart compile exe bin/server.dart -o /app/bin/server
 
