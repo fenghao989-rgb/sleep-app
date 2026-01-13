@@ -1,0 +1,22 @@
+# Ignore flutter app sources and large assets from Docker build context
+.git
+.gitignore
+build
+.android
+.ios
+.idea
+.packages
+.pub-cache
+.pub
+**/build
+assets/music/
+**/android/
+**/ios/
+**/macos/
+**/windows/
+**/linux/
+**/web/
+**/test/
+**/*.iml
+.DS_Store
+ 
