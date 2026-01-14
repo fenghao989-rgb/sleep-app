@@ -1,0 +1,9 @@
+/.dart_tool
+/.idea
+/.vscode
+/build
+/.packages
+/.flutter-plugins
+/.flutter-plugins-dependencies
+/pubspec.lock
+/.DS_Store
