@@ -1,0 +1,20 @@
+name: sleep_app
+description: A lightweight standalone Sleep app extracted from the workspace.
+publish_to: 'none'
+version: 0.1.0
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  just_audio: ^0.9.38
+  audio_session: ^0.1.6
+  share_plus: ^6.3.0
+  uuid: ^4.0.0
+  http: ^0.13.6
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/music/
