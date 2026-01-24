@@ -39,12 +39,12 @@ class _SleepPageState extends State<SleepPage> {
   ];
 
   final AudioPlayer _player = AudioPlayer();
-  int _selectedSong = 0;
+  final int _selectedSong = 0;
   bool _isLoadingSong = false;
-  double _targetVolume = 0.6;
+  final double _targetVolume = 0.6;
 
-  bool _timerEnabled = true;
-  int _sleepDurationMinutes = 30;
+  final bool _timerEnabled = true;
+  final int _sleepDurationMinutes = 30;
   Timer? _sleepTimer;
 
   final List<_Song> _songs = const [

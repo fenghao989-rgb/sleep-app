@@ -1,0 +1,815 @@
+{
+  "version": 3,
+  "responderUsername": "GitHub Copilot",
+  "responderAvatarIconUri": {
+    "id": "copilot"
+  },
+  "initialLocation": "panel",
+  "requests": [
+    {
+      "requestId": "request_fc3cf95f-d690-48b4-ada5-49a8f6967a8c",
+      "message": {
+        "text": "flutter create safety_app",
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 25
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 26
+            },
+            "text": "flutter create safety_app",
+            "kind": "text"
+          }
+        ]
+      },
+      "variableData": {
+        "variables": []
+      },
+      "response": [
+        {
+          "kind": "mcpServersStarting",
+          "didStartServerIds": []
+        },
+        {
+          "kind": "progressMessage",
+          "content": {
+            "value": "Determining user intent...",
+            "uris": {}
+          }
+        },
+        {
+          "kind": "progressMessage",
+          "content": {
+            "value": "Searching project template index...",
+            "uris": {}
+          }
+        },
+        {
+          "kind": "progressMessage",
+          "content": {
+            "value": "Fetching project contents...",
+            "uris": {}
+          }
+        },
+        {
+          "value": "Sure, here's a proposed directory structure for a Flutter app:\n",
+          "supportThemeIcons": false,
+          "supportHtml": false
+        },
+        {
+          "kind": "progressMessage",
+          "content": {
+            "value": "Generating workspace preview...",
+            "uris": {}
+          }
+        },
+        {
+          "kind": "progressMessage",
+          "content": {
+            "value": "Generating workspace preview...",
+            "uris": {}
+          }
+        },
+        {
+          "label": "safety_app",
+          "uri": {
+            "$mid": 1,
+            "external": "vscode-copilot-workspace://9fe5780c-6217-470c-bfb5-6a31634c2700/safety_app",
+            "path": "/safety_app",
+            "scheme": "vscode-copilot-workspace",
+            "authority": "9fe5780c-6217-470c-bfb5-6a31634c2700"
+          },
+          "children": [
+            {
+              "label": "safety_app",
+              "uri": {
+                "$mid": 1,
+                "fsPath": "/safety_app/safety_app",
+                "external": "vscode-copilot-workspace://9fe5780c-6217-470c-bfb5-6a31634c2700/safety_app/safety_app",
+                "path": "/safety_app/safety_app",
+                "scheme": "vscode-copilot-workspace",
+                "authority": "9fe5780c-6217-470c-bfb5-6a31634c2700"
+              },
+              "children": [
+                {
+                  "label": "test",
+                  "uri": {
+                    "$mid": 1,
+                    "fsPath": "/safety_app/safety_app/test",
+                    "external": "vscode-copilot-workspace://9fe5780c-6217-470c-bfb5-6a31634c2700/safety_app/safety_app/test",
+                    "path": "/safety_app/safety_app/test",
+                    "scheme": "vscode-copilot-workspace",
+                    "authority": "9fe5780c-6217-470c-bfb5-6a31634c2700"
+                  },
+                  "children": [
+                    {
+                      "label": "widget_test.dart",
+                      "uri": {
+                        "$mid": 1,
+                        "fsPath": "/safety_app/safety_app/test/widget_test.dart",
+                        "external": "vscode-copilot-workspace://9fe5780c-6217-470c-bfb5-6a31634c2700/safety_app/safety_app/test/widget_test.dart",
+                        "path": "/safety_app/safety_app/test/widget_test.dart",
+                        "scheme": "vscode-copilot-workspace",
+                        "authority": "9fe5780c-6217-470c-bfb5-6a31634c2700"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": "android",
+                  "uri": {
+                    "$mid": 1,
+                    "fsPath": "/safety_app/safety_app/android",
+                    "external": "vscode-copilot-workspace://9fe5780c-6217-470c-bfb5-6a31634c2700/safety_app/safety_app/android",
+                    "path": "/safety_app/safety_app/android",
+                    "scheme": "vscode-copilot-workspace",
+                    "authority": "9fe5780c-6217-470c-bfb5-6a31634c2700"
+                  }
+                },
+                {
+                  "label": "ios",
+                  "uri": {
+                    "$mid": 1,
+                    "fsPath": "/safety_app/safety_app/ios",
+                    "external": "vscode-copilot-workspace://9fe5780c-6217-470c-bfb5-6a31634c2700/safety_app/safety_app/ios",
+                    "path": "/safety_app/safety_app/ios",
+                    "scheme": "vscode-copilot-workspace",
+                    "authority": "9fe5780c-6217-470c-bfb5-6a31634c2700"
+                  }
+                },
+                {
+                  "label": "pubspec.yaml",
+                  "uri": {
+                    "$mid": 1,
+                    "fsPath": "/safety_app/safety_app/pubspec.yaml",
+                    "external": "vscode-copilot-workspace://9fe5780c-6217-470c-bfb5-6a31634c2700/safety_app/safety_app/pubspec.yaml",
+                    "path": "/safety_app/safety_app/pubspec.yaml",
+                    "scheme": "vscode-copilot-workspace",
+                    "authority": "9fe5780c-6217-470c-bfb5-6a31634c2700"
+                  }
+                },
+                {
+                  "label": "analysis_options.yaml",
+                  "uri": {
+                    "$mid": 1,
+                    "fsPath": "/safety_app/safety_app/analysis_options.yaml",
+                    "external": "vscode-copilot-workspace://9fe5780c-6217-470c-bfb5-6a31634c2700/safety_app/safety_app/analysis_options.yaml",
+                    "path": "/safety_app/safety_app/analysis_options.yaml",
+                    "scheme": "vscode-copilot-workspace",
+                    "authority": "9fe5780c-6217-470c-bfb5-6a31634c2700"
+                  }
+                },
+                {
+                  "label": "README.md",
+                  "uri": {
+                    "$mid": 1,
+                    "fsPath": "/safety_app/safety_app/README.md",
+                    "external": "vscode-copilot-workspace://9fe5780c-6217-470c-bfb5-6a31634c2700/safety_app/safety_app/README.md",
+                    "path": "/safety_app/safety_app/README.md",
+                    "scheme": "vscode-copilot-workspace",
+                    "authority": "9fe5780c-6217-470c-bfb5-6a31634c2700"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "command",
+          "command": {
+            "$ident": "github.copilot.createProject /1",
+            "id": "__vsc08bb75d2-9b8d-43b0-83fc-1c1a2dce7cf4",
+            "title": "Create Workspace...",
+            "arguments": [
+              "github.copilot.createProject /1"
+            ]
+          }
+        }
+      ],
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "extensionVersion": "0.36.0",
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.workspace",
+        "description": "Ask about your workspace",
+        "when": "!github.copilot.interactiveSession.disabled",
+        "metadata": {
+          "sampleRequest": "How do I build this project?",
+          "themeIcon": {
+            "id": "code"
+          },
+          "hasFollowups": false,
+          "supportIssueReporting": false
+        },
+        "name": "workspace",
+        "fullName": "Workspace",
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "agent",
+          "ask",
+          "edit"
+        ],
+        "slashCommands": [
+          {
+            "name": "explain",
+            "description": "Explain how the code in your active editor works"
+          },
+          {
+            "name": "tests",
+            "description": "Generate unit tests for the selected code",
+            "disambiguation": [
+              {
+                "category": "create_tests",
+                "description": "The user wants to generate unit tests.",
+                "examples": [
+                  "Generate tests for my selection using pytest."
+                ]
+              }
+            ]
+          },
+          {
+            "name": "fix",
+            "description": "Propose a fix for the problems in the selected code",
+            "sampleRequest": "There is a problem in this code. Rewrite the code to show it with the bug fixed."
+          },
+          {
+            "name": "new",
+            "description": "Scaffold code for a new file or project in a workspace",
+            "sampleRequest": "Create a RESTful API server using typescript",
+            "isSticky": true,
+            "disambiguation": [
+              {
+                "category": "create_new_workspace_or_extension",
+                "description": "The user wants to create a complete Visual Studio Code workspace from scratch, such as a new application or a Visual Studio Code extension. Use this category only if the question relates to generating or creating new workspaces in Visual Studio Code. Do not use this category for updating existing code or generating sample code snippets",
+                "examples": [
+                  "Scaffold a Node server.",
+                  "Create a sample project which uses the fileSystemProvider API.",
+                  "react application"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "newNotebook",
+            "description": "Create a new Jupyter Notebook",
+            "sampleRequest": "How do I create a notebook to load data from a csv file?",
+            "disambiguation": [
+              {
+                "category": "create_jupyter_notebook",
+                "description": "The user wants to create a new Jupyter notebook in Visual Studio Code.",
+                "examples": [
+                  "Create a notebook to analyze this CSV file."
+                ]
+              }
+            ]
+          },
+          {
+            "name": "setupTests",
+            "description": "Set up tests in your project (Experimental)",
+            "sampleRequest": "add playwright tests to my project",
+            "when": "config.github.copilot.chat.setupTests.enabled",
+            "disambiguation": [
+              {
+                "category": "set_up_tests",
+                "description": "The user wants to configure project test setup, framework, or test runner. The user does not want to fix their existing tests.",
+                "examples": [
+                  "Set up tests for this project."
+                ]
+              }
+            ]
+          }
+        ],
+        "disambiguation": [
+          {
+            "category": "workspace_project_questions",
+            "description": "The user wants to learn about or update the code or files in their current workspace. Questions in this category may be about understanding what the whole workspace does or locating the implementation of some code. This does not include generating or updating tests.",
+            "examples": [
+              "What does this project do?"
+            ]
+          },
+          {
+            "category": "find_code_in_workspace",
+            "description": "The user wants to locate the implementation of some functionality in their current workspace.",
+            "examples": [
+              "Where is the tree widget implemented?"
+            ]
+          },
+          {
+            "category": "generate_with_workspace_context",
+            "description": "The user wants to generate code based on multiple files in the workspace and did not specify which files to reference.",
+            "examples": [
+              "Create a README for this project."
+            ]
+          }
+        ]
+      },
+      "timestamp": 1768065173989,
+      "modelId": "copilot/gpt-5-mini",
+      "responseId": "response_27ec435f-2bb6-4f5d-a92e-0eaf49888545",
+      "result": {
+        "timings": {
+          "firstProgress": 26634,
+          "totalElapsed": 27271
+        },
+        "metadata": {
+          "codeBlocks": [],
+          "toolCallRounds": [
+            {
+              "response": "Sure, here's a proposed directory structure for a Flutter app:\n```filetree\nsafety_app\n├── android\n├── ios\n├── lib\n│   ├── main.dart\n│   └── src\n│       ├── app.dart\n│       ├── screens\n│       │   └── home_screen.dart\n│       ├── widgets\n│       │   └── common_widget.dart\n│       └── models\n│           └── user.dart\n├── test\n│   └── widget_test.dart\n├── pubspec.yaml\n├── analysis_options.yaml\n├── .gitignore\n└── README.md\n```",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "f9ee6488-38e2-4f8b-896d-6cf7168061b2",
+              "statefulMarker": "VfdY56DPztujiH80y4daU0yeAdF0OONrvuPQNir/hJO7ylTXFwhzB7i4DcN+M3Xo75qwM+bfboChHH/LDH7srVtnsm77ubM9TBM3302/VY2AN7UdrLj/7bYtwCjxGK5XMSzFpq1zI08icvGEu6UmlGUiOp/JIyJGb+ymGK6QrtoooDnT2UOZ/WOZfwCV/F836vX7YJgJrCwAX6Fa8ia+Ev3S2HnAuRxnNaFnWzQ8QbGN+tlUlYNuFy8CAnT14mmEAW8/yPSNy7zlUBpAA2BRgb/Ijxhgl7vPZki3boDNz5bBcxfczC4Zcnw9JCsU4uQWxW71hXQWx12h1wREe0um27ABwkAkTYYo8EA2vzNKaJTHf658d7Xs6171t+MuSZ5fwP1OPMJbGUGKo2rhclhEs1R1OQJuv770Wg==",
+              "thinking": {
+                "id": "qW2X1nTtJ3orRrItLrBwv17Y7QmtpAiqrucodf6+XBG6jn7A1H6BknWovf4V3zDwu8AdZ1LGzSHF1lW0HoB5yOGhcWEMMQQrEDMcxrYj7Eae7S/LUSgPieP60qm4ciPZ+kaWqdB6/fowe5K+iug4BK/5Ifgqp4a+1Bs3MnDPqsxqS715SA0Qgok1oaiX2mjBl2pTlNKQuxqadzeFCDIKvIvlkTltEotN5oCvDrmGdIKHJJA6tDPPWO3tfjaCG1PXzOQqqbn3sk7PmYoObsnky9BqTDG/Ev+0MkLsk+yCD3Yha86yOyfE6uU3I1TOC8PUwsfkjhKzZkM9J+6Y5wdpdxqz5EABAm+ZUBir/o20OQzfO9bHAWzd+67QZo82+0UBTapj8W4ucgm15LTM2XSMKMH03oCAmQs=",
+                "text": "**Structuring a Flutter app**\n\nI need to ensure I start with, \"Sure, here's a proposed directory structure for a Flutter app:\" and include that in my output. It’s important to replace [project type] with \"Flutter\" as specified in the example template. Afterward, I'll need to format the structure accurately, using a file tree code block. I also have to focus on common files while avoiding build artifacts like .dart_tool and build. Essential items to include are android/, ios/, lib/, test/, pubspec.yaml, analysis_options.yaml, README.md, and .gitignore.**Defining directory structure guidelines**\n\nI need to remember the rule that says to avoid including folders and files generated after compiling, like node_modules and dist. The android/ and ios/ directories are part of the project template, so I should include them, but I need to exclude image files. It’s also essential to add README.md. Following the HTML template is crucial. I'll start my proposed structure for a Flutter app with \"Sure, here's a proposed directory structure for a Flutter app:\" and use \"safety_app\" as the project name. I’ll include necessary folders like lib/ with main.dart and common files like pubspec.yaml, analysis_options.yaml, and test/.**Deciding on Markdown format**\n\nI need to keep things concise. There's a requirement to include the programming language name at the start of Markdown code blocks, which seems odd since the template uses ```filetree. For a Flutter project, I should go with ```dart, but the template says to stick with ```filetree. Now I’m caught in a dilemma about which instruction takes priority. The developer emphasizes following the response template, but I also need to meet the language naming requirement. I guess I’ll have to prioritize clarity while adhering to both instructions as closely as possible.**Choosing between coding formats**\n\nI'm facing a conflict here about which instruction to prioritize. Both the programming language requirement and the template say different things, and it feels tricky. The \"Valid setup question\" examples used ```filetree, so sticking to the template makes sense. This rule about including the programming language came later, but I'm wondering if \"filetree\" can be considered a language name in this context. It’s not standard, yet it seems to fit. So, I’ll go with ```filetree while keeping my response concise and direct, just as the templates suggest.**Crafting the directory structure**\n\nI need to start with the phrase, \"Sure, here's a proposed directory structure for a Flutter app:\" while replacing [project type] as necessary. That part is straightforward. Next, I should craft the filetree structure, sticking to the example style using ├── and └──. It’s crucial to keep only common files, which means avoiding image files but possibly including the assets directory in the README. I will ensure to use Markdown formatting and the filetree code block type, with no additional text. Let's finalize this!",
+                "encrypted": "sop36FQKKpCKcs617NM90NplnIS1rEBZGqeO7ZGq0z0VL89TDFP0bE28btGBQVFUMPArPEH6y0m6xEHyCzpIrJ9M2dn+ayES5MjUb8qEd2fgNrgUR8PYXKPb18eISbXmPzUy0CySt75oTvFppg9KaHVhShc9uB5zTKAOAXhiKL9liYk0DN0ciGHlyFEjDI0bCZTzOe01QyXHXeUin2jsk7WNvTPw/l/oELZGq3NAJuZPcpsf2dvLwP99AWMdFx9jinEwXwMwvMGZ2JvxbI7uLFRr2h/uE4MRUvNr6CCW6n1LyXc/udgTqggQrkYyJGEYX6q13jtzYRk/xJq/gAKq/Alw+TaRFZfCY+tnWvJ2bknL5j3dZoHFzE0Pz+BLb6tf+NTmKTrXybNKvjao/3RTogWw/oObpDGGwlsLmVQXYrqlTRiNroODBquIgqi16CFPJrE6F0+DgpVgrcqpzyPi6Pu+zSgHtYB9+miP+yDBC+xQRPFNZ3jvFB1t1SQM/TLm/yztHvmpxSw+bIQ9A5JIuuhcdaBYmmHMEpBXUCOgsMxdF/dhfnfUu0kdNdlX5CHlW7qMVpR2RlvxxD/b+M5eOQu8enc5vr8+jJ1cJYBm5svG/kcGGaU0a/b7QaodmzNRlXr2o7KbP0UeOOtb60VUcKajzlPVNQ3+qCpftlgMhaJXXbOSWWVFwzjrBaEZxwX2Li+c0PLdvbgmJ5eFpNe6wi87vCMP3zD4yi8e+QpPR2/YrzPFWOiLsHBQ0CKjFWtZ/zxrDcGpwt7JzkhTwNdP/eCan7F/btNIaISXlRxzJwW8ux5WoBEUB3Qz6uML1Lhzw4pqs7I8NOUEUmhhT41BYb4q7L5sQpHf2ru7gUSpDp7v8IHPNAdbFTdYnb1UXbffJNhqp7Aop1q0s4Ct3ybRwpH4D/KSjdmQjw7n5S+SSBBnZ/zRXg9LzPCfDti95Fk7J/n7wxIfcm2qqr5OG4G3fKOmF4Xp1N3apQ3J5zn8T7MtJ2ZiIat3bwIxzHHBG+GvDXdezDw5qNr4JeiarJA+z3oLY9cKY+6O8AkGViGiMfPEL4CWgQX0GzPXWQr9JsJKRWN9IlZH/P1b1Pa3jcupv24HfvoazW/OkuesuNeSbmtUvFapuC1EDfNGV7JYencIU53zRpuMo1xGmAKL3qdhEBE4AMdi0/Y2Z6gwH0tCBsrMurI7cG/6LW7ejbnYTK1+Ey0Z9rka8XqsRVYYZMfnnE4ugz1Y1V2r5svlUKstKMIXYnWUDul8sd69g6Bs+JHcwk84qrFQAr4O9jWh5ug+fzA8Re0jA1WzrNSMPTAhjJ0hmEa+MOWirEUYt5qEVXPQVXtKOTSu17RFzOeZSJn2VDwA1EEHTTIHNxXBHbdjuy7suHadi3N/Gw4gwhvDgnWjiVaFZPuQ9tuaCE3SOjqml6eqqJHyaElMDNB7mByjXLiq8duoWTPsbZLvbtGAjFcQ81MV1Qc7F21M+cDfkGXcbyC10Zul8IYHV3NVcsE2w9VtG6pxEqukStuSh1zeLDHvZJqtOMGuE2gG6cTJR36UXe5b9MIQ1nWbvZP4iW6rmt72ekF5WR4xzw2copvK/5xjPCKP1jaSqRzUgnfMBkbk7+fpSU6dkdhO9WMQ/O1dEU5RHLe9ZilaT8uKGa2Eyj2EsQxoixfg/5x+4q+5RO2svpwaUEdCkV8J3DgyymTQ6ZQ4k/rWbNcnkI+vj08Mi6WR+yRiXbVJc6acUEYB9cWlO5xASU+6csSHvlCdgxK3XZv11a9NQ7yZ7/6mpaW5uYt5wvlg4dnrM7EFgTjJPywrTWcBjjTNZGdertzcidi/7JkdU2JzHrqxvJLH3IDMuAO4eO57mGth8fP5fHAHSqU+1FfneWnwGcbUMAWI/eYzisdvGYJFlitHQVTXsJOWGQtpWCyEdgLwKD0HJ8xpqJaSjAF6mM7fKB5nK1eZ0cqm8yONSkWFcsetaT3SP2zZj3SYDl2AfUgk0HQ/GA2I7Xs58kItNfUd8BU3pJEcxHvHtktnQfi7rT+BIMKdqI95rlbH81zOZbqV1YdgykJYzlXv3GwY6VUwQpsO6/j38kIAonI+nvVgb7632w6S6qCeNpP/YpCb7wW5jXMtA7KhmEsfETx9lMIMbjPFjMPUCu8VqJkmkKkf+FwmbLQ6InzWV+SJZtgpBzVtl83WK9YxkNfjL4w7VdOtPSkPCovEL5imOQvygTVGJ2cfBThiGSVRb8zOFv3Shjuup9GA943aB1p3Gtlj9mJ+o6qeZPoCCcO4yE/twRXDuiu9f0Y90kREQ1scfGYCidz2KvVD+O4cDcvQtklBG0QbtMovvw2f75tgI9aqzXDMsYACWrHZ4xMpPwXfQgsu0aQj1EYLJGAKhL1APLRPZgCuh8N7KPeEbq/1AyrodrL8DT6KpgnlYC8DQ19rtn5a75AolmR5bh90NYtlwjQroe04sYsmDlUojN36QT+DFkELEjOT+PVnmSAtn2YjV3ldO8InwZaeZrfMsZGNcydZYy7sWytf0852adFe1EdRyhqkMTCCWS/oSV+KKr/kS4L9aB+5hI1QttzhkeuCSbfm4DHH3GtJ8sZwJUuhPCSK0Gdu9dwfCWf5+SZR+ehiCbCgNQHL4v/Y/E5V/vfHccIZ/wKSuCnXDGeWpKZm47K8O+aWo83ZzKFA9drVcOxsTYZyrOE+UXixOJBJ+SEoyAz3qy80frMR2TcsowESE20FTnbXnOC3VhH4I3608uT92f6htrdf8RKaPxhB947WGZGp3+rxcLg8XokLMDhhz5zkgQP0JLGW3G3u0xjobEO99eCMSIOZid8yBr7ptD3vFHWsm5xThJPuKLaUOXzqDhEQnPSN/r8Ax96ZpfoAqBNIs/asvmXp473Kc10g+6zyXq5mff83afV4h+6AGXD83EWpsH2fDOAEgI+4iW/l9JMQFICrbInAK2PhEZB2p7QIaJL4KYCSzeCMbB29kNP2TCWcm9WszqH4PvHsyyHeqnpJLHi3cGlxNOIUfWUoAyxx8/+hvtQLrptSFrsDP+xJI3+2Aavxn5J/DPUEgYLTs6xpYwnOfmEqTkazF3SL+eQ9VhuKKXNpeRbeKvM0O40yseRglgbSLW8FGjilPE15c92f9FPyJQ8JFnfJOdfSaWdb855hJvceVRa2REhqjbfFzLHCoKGIfZ8Px0jjY8b0uQP8DfsFozFFQ5EKZNFSebqBP+ElIxwhSpM8dd24j+UcW8ZDNKd+oVOFcsMb68CCHOwBqzrAH4bEqapNQEp5xzSIFc1WJeyH+hxxLBFjJYsTPy8M/IaXNEUjWvuZXSsNfpeFD8Ja8m3lFZ60tAu8CxIDUN0hdCsrhLphLEORGsqztrhuABgYJA0g0aEVbTHCtoLV86Owj7lxGjwYZa0LSqnFW67ACLAX+23ZI1abKp7zAdAaCBKvKA3qAPPREkRk1qwHANphO2zedB997zXTosOijyFKVw6bP7vfje7FZstARtoY0AemSiPc5kyGf/b7dnwfMB3U7A1Ge3mOPKTgJG7fpm1jTFjicN+YP+4x/Q8D+z7qnY88DAK078ps7D7GD61binIUH6F9idNcP3v10FykgMksNzDiV8GE6mDEZabA1+N40exqj1sMio1dt1YLdSmPeNaWoYxOnRUNnhpK4OZOR4BuQMcbXppbCd9/lJDtt9TWc3JdClV6XwDT1DRi3j16Gv2z8gtzPMKxRLcR//HMhTjHmRYfWCta6yrOXgRNfSMNPRA+m7BU+dLjMi7kG6vcPMRnxE9Sh2dGWILy2VUOemPz4XOCiUr4Xjm00QAKU7fWenOSv0zLDbOG5hvc5neohCa3UJauxMYAHXOxoIh4SemN+/XG0lEbFw7hM4ko267Xwv1xy+LaLhtURh1UrGnNtnXojRA1qajlWWwtNch1paJOfbXm3BkFyUXvYiIVElO9o4V4qMNJtZ1y3Lq0joQ8fwaUSOrSf5cT+yb894iVOfLNqS74ojKIm6Ip5kOoav19ux3c9DIHTR3ABe0Gx9Sj+Dr2l1n6EUhoqSKb36LgyYB0GHf7hDta/ykZIouZkVJzSSFrjOPkh+jytQssZ8AZzcD4M1hG0ycCYjEnKloS/MYq1+zhxsYWbYU/SK/UEjHyVKnIhfPWpW5ycm0DiJha4B1PTes28QJj4vvuOhSmzTiKx4ghf5dXWvABI9AgTl6GPUJIAXjLPhhMdE8eZpW6YnW+yqEDqdhs9ln3Ub+zYbXAL2kqSdpy0k8pJRhhngxH4oPbS42DoWgYcJcxeJNE0FsmprPJx/QPBjx956qCpvyAtcJdJCl907jiTzmi0GmJmsuMlJShJ3LgL3caXLqE9M78NFRkVQ+xIxNQDg62LtPCQFQdODNAigo9Y5D8INqIoZUdeer4O5Au8q5zGv/hCZRYKBjxnVKPhh3Ul2sM6mRV/GL9eQWqBcOyIL5+m7acslUA53g4uCIb+2La8jt8zuyM62KKOF8OMiFz6Ur2irmP+5/K4wPCuhfffNCwc92CNtcQQuE0LFM9LelsKKQZ1vA4NnmjrLqH7dt9rEWe/M4phh11jWV9O+pUnPLeEpKqn/jmgakz6wGHL/GhX+mU/bJE0c+R+ds2eFeUXnv6homZiEFMJGzcHBNowRNQ/uMt1cBedqBRn0ntTgJbvA+Ib9Y2vvi+imyCO2CalORH7foQdR12h/bQslAGNK018UpTGhpgRQerxbricGSrAgbhHzwY+IRwtaO5kVoPDCP8BpHvZJdgly8KTiXnWkNLKHVuS9W1+O6tw6L0+GfOJSs+areaEwaDpFZBZ7Or3I34hIFRVekg/qyzY7Oi9EywP/78ATHff6bOoo2xG3F/V642OdyIigRXcH5sLE2QeRGA0C2H3Bn1+8LVmge3uJD+6HbVaEklZR7tcks4t77UHf4O3XSrVtWM6bE3ZoWXJ3EC5fMr2j38FAqgZIkgGy3Jiwdj8zjLzjYxZV1UVhfq5KrS7CFIgiSDpae9OcBP3h/9E6oT09mjgoCau8BGb35AVXfmUiKItp8YBoP7Nq9kNmaLDBNRx99v2vFjTkqfpFNiNyQ4bQAv5SQH52Q13aiKuYjKkZNZ2sREPWH1hI01v7A4+C3w5Qp3OwFMQ78sQwUatM3FlIJ6XWEKD+CpqYK3tOlMfnYewRgv21GVZM9s6gkcF5xrsMHvNg0N7OnolbxVtbZKYkrCuksiGcQVCN9mefFDzUAQ54LxHp0GDKUjqV4ZcrcuE0wD7dRaHZbMeba1GpSitJbj24DgkdfKIvaoa1sHFxWxofXux+2BpbsEqyp4ZvznAo1IeYtQGiUykJphADfA6blQ+As1FF5q497JpC1zd1SWjb5hP8Wu6RDRkfTJChh0ENTXiiTbHRj2S1xZNMV8rw79uOKAIWE0ap+YcK29jp7U2gPHb+nOs4nyjNpoGmvkFLqz1GpJnjzQ4viFU7TTHdE3iEJh4eGWnEQkZg0kSx6VsLodCabWB4nq1xgaN3/3aRN/nyESJFh+TCRDuKyQMhEIWmUiZOIB0sLAoSdB18Oi8a/awOHJlROj+2xMZkoaL6/IXEDV/EfnznH0YCjOPNo6R+k7yelaOgxT7vZmnincuXzQgeO2l2a9Vi0GlVXhaIHxNW0GycAXri1ww6uG1KBcf76R/mwMD0jBPe1l6kV0ZEY57y3r1hWCYNMsk2v3lfKTS+m2UDFRY7Wl1uig/ZBJyo3GIIJ4YyCdxK6+4hxjZJ+IyEcZIqifIhTcGnOUioBDYo0cIQ61sBJmZEu/MpzWgXl1oDLlwVuCiGu8I5c2sZx/uY/8zr6C/aMpDCFT7SBbCStWQTjn+En2dzrsSH3sXMmTj48L+SgOm3GOTljk3TzaoXKlupSFQVqqNLGgL3+Re0/et6ARQqlE2DSD+RmNLPpRDjW1wkxF7R3/SpJPlXnZZlHb2D+jF8j7x2paXOslzmhfKHea/sY2nojNQfhvOxtYb5usL14DLtVbEWQloN6apEiCKc0eHNpFjL5r1c0SmAyUfR/9SabGoJxIiU0KRj1kbuH6gWFuvFh4VsgzLydW7NEPCT5bgUEFG5FIlaqbnHKNU9Okc58tnr1urcOgK6RWoGJimNHKARCLKupjTqckEQColGEKjgmNPG2ZfXKM1Cp0I1fMwZ5ST4s8aweWmIx7Nj/ehzJaldtwlYci9ejj4TvJM1W2tCHijyZ85p4N3jQ+/K3ahIZ0HY0/Y1oXjRSpd5TDQL5/egZ7jqgF6WLloy13HSHr8Xvwi7kwP7lCe0dzvKxOEdhinavbAl+yLYCJBsYIFoZsAaimxF4nas56NKarEw8Ul0pb8Jv9xphUQXDHo11rt/4q8TEbSpJW0WnQHdE99wcBeWqJX10m+rWXF2oTbSOVyUcCAZvDVuS63T8vUyG4Uj2NraoIC2tmjqVdmcilfF9DvifZydMgjB3YaeLLEbqzgmdhX+9tQFqZfNSJw1V+gHyBKwGNX2oJwp2A06K45mE37V/tpN74s+w+DAWyh69+/ktMURJHbY3Ixtyis3NA78/6SNTZfVgfJkuCzoNKtO6X6Uu7K8RJ3549+vZ+qP+cNy8U7MWfp7epSp+5FAyLm6yx1ZFhmEdF8vxz+zB9K/Ye/oRa57SAtjJbvcXGYVn+AGzsfuKtuTvY1qFR4GeWwtWJF17qqOp2+o3rwROZZtzWYovm4VoPnzJtlcC/Q0QEb/y+kW7wrDOwps6I8CC4ARa7fZhsJp35omTg7TiczQBXmGxFRTONAnfz0T0Wblx8+U0RRAHtAMekWk2Pll0I5aCcv+IXwv6NceIE9Yzc/wjamKksmEoWuwdWzKGKIOQsSK92vKwBDziJ9oIbxxe7LZ71Eno2SuutSHevjJD+7+vDVmV5TcFDfx2N8QTcS3qayI74FqKJKM2Wz1NrVq3fA1WBG7b+xspLUAsAqI7dYUFryTbyFcmNoRDyJvQcSfO3TS0EVKS4IYaOdFCnDLXpxFJ4UUwGqKfsj9sFd5uQnfRxeSavSaqje6fEGoBlt2ximuH/MbWK8UNuQ3VBJHWM25z9s/3HUCSlzo/TYeRLWBzAVQ5C84kmcyH5OF7IcGUFqZQtvOBLPErR2P8ARVHmtOpb6UFetsJ+VS0rXtuHyvKNwiVd3hoWfAkN0VSx1UR7RzyoN9Noo4uxpz2SyrcPhlKf9CCU0pP2go/j+2iLrPQLc/VP+KxmARGwVDrCkdkQ6bBORUaH7S+rVETJS/1bJw2Nb249NMjfv8H9edNkQicKtZnKtZ2/QAkmzqfELJA3at/8PRABEEbDdOih95qsfkEgIHsU4AYvBZYFFTyaLsqcXoy0zXAbJiizd0qEJuvGk0nfkg68qukOZpEEZk3mfhpzWbYvhmy3yTTGNyXFHDwKbSAv/NMUEXuF4DZeXBoLFjt1z45gQiLd3Vxp2BHLAeViUWe3n7QEJOqMXvHynTAO2AbqiovkIG6rPiAKYK3N6GEWUlURUs/ROHgubvb1APQc8YGxPv1cgArg2V9W/8fabVYN0PGi+2N95DrgmhuMFcFhkYSU8AtATJ5nZh+mjHJeE4QyLdRVyseDfsYiS/CT3asZ+bUImHfAUZgaFnF9+Jarq8SsyoZ1lBg3q6+OZ50HnuZPPiohuQNgLl4rjXs4fj+Rip7OzbpuaiJxuRCSbsfExIN9e9YdS5P0do93uv0CJ2Au2WTrUAqMXVFHfdIB1t5X2RXHaqGSYFarlt4nplXEa5VFHc1id7V4Sr+0NHCl5kWCo6/mrB/f1zl2u7hTEGct+pMQ/94j0+TEhCPHdxzWZBbDr0I6KGCAVL3t+xr6k3A/iihygezT77QqooO+wBSgmltP1VYdQxTdl9wRKnW4O3IMtt6Xhvo4NsEVZADlB32d2xZCVBnqBeOEkvNz0NecYpQN5/7fiBKON6Gtrik/jfm9AsF0oG93srGwFLTnb54ojJnicUI/dQ4vjyNZGGGdED8ofEipOxYzDroXCj2NUF+3QVYuks+HJYrNhNSSdpQ8h29AUUjvTcw49oVFkCu9m3Dd3EtL+jAKkgOeg19KfNuMuPso84eaVVrBfh2pvsYgrjoM3B7DobizOxb2gic0UeY3O57yMCuKmS4OawRnDL8eL78adV5gBbjxqnGRTGK7qRAEYsyScJBWO+9p/3zB0L49g1XMnGoIduQu4tEobPHg5KSUekUINafTUgVPbQkaM419K6Yut8v99lf4Y/u3wK/+zwhFoRWF0RWj4P6uaSysPFuZvV3LRaIigLt8X04pxAio44JojKsXaWfqIlNvZ+FiHoZgdTXmaQ2i6ysMcf6ZzwIC5UhWQABADoivpJH2B83Mt/frMD9MY8iKalhs0TPSV25/TsqQe6JI0873+iTVpl6XpN++FrXJYG0P6xtugftEgppx56KhTekmASu4Tr9GWJOEjk6gBKlnGalZolMMLktm5VOHv3IIXMM4yvt6s+n7pkF9Qn5Ymc26qlTFNhO0ZoSrlkw9Uq4W/GSc5olDXY+MZ8MiBKewNoAvubuW6zii20sE3AUWj7h4CE3tFoLHRSp2476ctZ9zdrj0/k4VEfWHErvb6QJaWsxGmXAqyhg+g6pMBgLyzhKWrTwvIkTUpu8ywbsSIUIDxdEQH9l+LjSg7cG+YZEbhZ+5nmOCt0Wu39URQ4zojYRL23mwT0d77raqnYunGYsaiwBKxS1HoU+W/2b7itsRip+LMgLMj0vvfENNoNDQhxaOSr0LNcBLuqoFVVgz3y/0Ilys6OvVwRmewO77AzP0+z5uzVET6sWwFlTeYm5crOjXiEnElAv5Sv2ZHD4xqAjKs+iWF3yRjWmAd9j9fwsLSFdeYHozmsbkAjHyZiO3NcYWXStxyRWYt4eVFOyD1jyDdGbC0cgLy9HRjeWHxmC7oTuY8bt0DuicBN0gqFM2DIzyqQ3YWDypdd9R8UD9N4hSWGKdBwoNVQxCbioyCE2zis0pV+ejOpLARdmTEmy3zC2rZpQ69qSAPlGRhoTdHGtd0jpMuD1NmYKX8l/YOf46hBvyeQkYGXf49wlqVayyVFRTCjPEXmIferkvOSsT80i81EEmjRSxs3ouMaEC1TGzYfmo4oXT/c7D6eonqyLALTOboHegPj+Fm0ED9USCJIrvv9ttwAhPoHuvANzVQDlR88baKUA3L0B9DQDfHBHHLyIu4yzTK1B8dyvM1p8XQb4rd3TiJlnHhny9SW7kX6jvQmNFB2GqTij2LtNJH8aFta7N3+epxxg/HCyixDrskleCvO44mDO3/iY1BbyxXWdGvF/6Ea8/FJAgcFlGZ0hFC5lU8wpJmHPKTZjQMuq+rMKT6Ni9Vxs/c6J3WlUCmzWVX4+iFRvm5peSRTOQ7pMMF2/QxDFYP1hkwTNIwR4WQCkUCUhHjc2CB0LSG7bJsBoqBLnaUJczNjEyTpn3VgCPl/VxBxLgP9djdC8nrFEp3lkOsVs7X1BQE/zBa8xxkO5VkLgVuIOC30BPOTzXfSCr+fuZeD7Pfg2ao3StMKmbIOF6+2Z3vsIVEKAyrh3FH6uHNkvqMIY4CnlqGV47TZRtmONci84uDDpdHsyNkVhFIyNcrtseghrgCaEWTL5QrXs6YypNdXAfrE87XvYLMwiwqGpXHRXujG/L6YROKasVBdjedLadq0e7xxceNi2GvYVoZgUcPzNZIU9NRELKDa61O0+Xws3t4gGTm2vOiGr5/yBrEt/KYHC6CWMBJ2XcKmracvHNpAuGUhwxjfar5vj5Vchv4emoKMfs57CE35znY7KUQR6C9QbOtgGYCWeoa+WRwpNjpsY/OItpK9efWJHBsq/d7jeLthg80gwMqiK8Ukydrn+9Q0fxZwNeAe5Su/L6wooYFoAY1F5nHMQD3kwXVwh6Nb0/vnz7Ovq1IJ1+jHHZALH81ZHsMD2sos+1l1q4ngHkCWzSu+muAVFRDbjXdjhKWuE5k44LJLpfdhXZNg1FCYruqovQpn/RFaWf6ksz9CfpjwIoG0yT73wQ27DBQdKImZbFWtStfmIsfLQ/4ncUSzrTvDzHDEaPkawXUCjTFQLJzFEdPPiEP2Xa658/rFILeXxyAkJ3RMs/IxBZRuiSNq49X7GJ4xRHuNG/WQ98cYAlu2ipuWA6kSb7P9b4Lj+jpQlkopCojcikfXt0wqjw02m1eGYn/rbVqy2Mo4cOfGrf+5LXIRnNqGE2TMMkHiAOltDEmpN3i+IgjCfALJNGxAyAl8HBsEG2178F22u/ype5vDgW7elW2s6IiJLf6FlylKTLxZDdgM6TlVSFWlmzP7NN407I/uJFvsrCz67Y6my6T3TY/ekZiyHF3UBrnRnYE3cTYWY+SjOLxFloRq/j1snUhPSki1PlsN7ob1h7AMyIcaJLKLGX8eFRNxyRmejqrJiNq2XffNwU3S9mr2ZnVgRV8poLV/wvvIajEI+06qxr8nOH2+/3nxvHaKtUb33gN+GL8iu8blJvdqrkPEEHu5uergwOzXDZj9qqtYC+5CS/cOP2l56xR3pn80cP+hnx5pOmUxXrSIV8FkPr7UbtEIzM5/8KApWdPy3M8W4TjkNOCsbGE3bt2ZrSO8BJCds6dxQpfJU/bWt8cBzEud829dtOlzIRC9IJRUbjrR329X1Y3bG4YPLy/I1ikCglAXEo9Z5ezzY6K6oTr3emwWLhVNrzPiv21xlSCPtWFEZeImYEgjwA5XFXzjE2EcMM8AYxcm4AsPu5betGaKirUHWQt4a8x3THLfxZPQeDApVGkhF86qNYOZ9LI2IfFtyvphZxfuHS48f2vadxXhCp/RAn+yMd182Q63m0mtsMsINxuVhBrBDwWOY+QIk5r8hW9O71qU46gFKMWRIlSARCINMPSh47Pqj1N2s9i909cJDP41syd8y30d8mYl6mUtRMvVqZkz3bysjTzstp3dRJT2AgESJ7dTXtUwfyGeJaAwBtx2womQMKo0PR7tX806AT537lMOaCZPIuKrPiOsmVyt8CXZjs3VP4zRc6zMARf3twHYzI5PXrzhvD+iKHOtcqRok+GHO5hc6Tpxcy4Nys2QAiO83V7gPFMzu/7pT64Ec8Hyd5/+/laKpgka7LqdsaNMIqgn+6iBJn3gZASlRrDuXDJZ0znqC7byhfjnL5if29azF7tT3wIvlPGn8EbMZ95W9Noh9lM5arc9sDqKQWJ3tK/vJK+/OzSfYPsLNhJ/qqr3GU6XSRJWVolsK2bGzD+ytBoPw3G3vdXc8XULTY4EWpt5uC/05bkoqYzFBsXOmtLTJEjq+NAaBhyC/kj4eqKw1mzMUKNBodSd6GzMwpgApiz5qtAuZRCAHxeT5aOy/M+z6tGWlRLEAKMyKpY06ZkX8r0BeNPFzA7eGHf9q7D2l4jGRW7glA5faG3TD2ktiNW1eL45qqUhJdv2/KgjxLezz4OaH6IORaYB90kj215VHosjtZCRmvkX10QwWPQ/NRMb2Z95rom/m4gFh1j9qup6HX9mrUmYRawfcwdcllCuX9xA+H6KabPSck2thjWLI1h6c27sCfRlhI7GozRkFiS1v8owufu7+aCfjcTlTFjp01qHm958D8cv7TCloY9hXvkxJMFGhGDDZtQb878HIWEKMPwgw2mlRLD8tJ2SwL0JTPUV4DeJD8ZLBYhX6k0PvGrIrWuqZU+BK90t85ricFNEToJW0a6LJi/f9Qtkmhck+pYyDFAU36Np01F5FCCUvhJaaXKBmqTkbf6JRvjywyQuBiMOZHDTEJsg0EQKEHTxUq4P6ehEcsxaVJekjxM9lS8CF/t1gseyK2aFQazXe8G6BeXmUH2en+A+VZvbkbistHgJ9ycIunAVNxkpImtGcceJJt8aLQN4ZoeYroKGI96HeIHZ1RZUqtUn/NyFIAmTHtcFjNDsxF7RU7sMn8gqoz+L6/08nVtI0mu7CgnsPmEsuem57wpdWPMaEIBNmvQGaCJ6zELHsq9rTs/17oYCS1CgEE3horsepMu/VWMPw2QkvtgY36M+t2lL2PaqyryFpM9qGgXnjq/xfxLHvYTYcdfyQXgKAKQZeK8URiHjzA0djmvCCE8mFx0hKhhhQcr3/Nn1G01xpU6JqZpdO6SHowGHE7qkCqxlrmKRTskYQB7U8XJ6nSkSjozPa6giZALheUrcZX7RHkOcXzCK2g7Hm7k8/tJNR0xupcSx0+TDyFymqPUcMjNam6jiKZlNdfGv5T/7Zmz3ouqTpwnKFJMz/vuzG5FHO/H6UTetQfPS6pEkmAaiYeAHEa45SIX4zwdFY3DdAk6dlup+Ju667iguq2qeHS+7Wcj0aYzqUr03vflSHajvO/iWTKMyVYD1GXeQo54Hngj/MtG5MVBe17+222zV2h2C7lU0byiEEImk8wz5tlJ1h/i5jQW7ETxUuVXZrZLVmdZOsfZGzIA5bTc/Ft5Vgly7u+eby6kk6JVkOlcE5FGpiDd92bxgacXZofbiyAKHKyptJzGXKMtK+1+vsLVyqzgN9InXDxNKA01exbMxTPK8ys2lrnFDe/OJQkPfXHKt7Nw2o+d0JhwDMoiI8Ve8oSF5OYaqyCh7mUXq4Qrv37jU2+zHw73k0AkO2qFJeeUZdqn+C8ZNrT4ZtZuewtzaKl33ncYG9CIaBYIdUL4DcJOJQJ86M+H5u75B+z3wXMcAKet/1COK26uyTIO5hayLyC9MfyqhheGorPbHWZAkrZAEdy2sqeBEZnh4h19j09QEAvkw3DljwlmNymMshAzb9NqDt9EGPRp7UsXh3eQXqRBEAH3P2zQ05AK/CGeVoEzUBDDp9PLKh92cKHnEuWUk1vy7hTmFuBQCZeyZ/FkLhQMwFacaRQPlgRVUCu+V6WFEzcNfzk7fRumo3zwMJ4xQPa+7mAaJY+Rx+AWOt0TX5wY0DdeCVuHGMN6t5fgpoOd4rODCgyO6fKekNHCTBb8BF5KzcW7g0gYhqXhM5qChvxEMD0lXn0OmbTeCongbd7glwX1wiZenWkYinVETTeQqnnqwn0hfNWEGnDYV8Ii9YFLfMcAZbmE28SGM+BKN/JAYrvA6S44lPaJ5O+LTJO3IXjVJ4XBorB8bsku/sKMzfy5Hm4L5r2WLdeOrcsQ8iKPEtMatx1p8mSt54+eZ360yfl5x4rmoWYWqjtrNkSiU0xD0F8xjqQY0qI8Yp6rkWO5WcDtyz9co108E7zaVowqtt3oqYzMJl0vjeFyYFtBrgC2uGmi7RJo5w8ZsLDvanuY7RqdQ/5sQvRGbOT/p1GK85Xt2h6m5OzdPRZpbh+kv6JkxYuHCDVoGKz/OjLoyxdCvhixx7Qy5eSibAQKy4F66Z1eV2FAxZ/KQbiuEdvzh9q57VxPxU0xPqAV/BH1QKIGZ7OSNUvvmhHmmL2uRDPHUYnyoddH8uZg7sJS2P7FqXtHFSdg5WD4A9aEIiiATohorRH2VthPJ0pZ8SuNzemti5LpZX+qZuY6QvN8mtzUkTfqurdbUiO+w7foi1eDX9L4725AHftTN+cw/jihvRrgvj/vuGlKzASgGqMvqe4tM/Hu65HSD3I+O2RtPr2ExLkmAISvvQJrqNuNaGwd3YrP/mJ5AdKaHRMGB94KpCcq5LwmFff7m1ACBaHtbLoCPsZ3UALxWQMpRSd99xpBs1kyVfC4Kso10AaGK0w1+aeZhWbX2nUd2Gq+TJ2X60HawRW6w6D31tfDQgtFIS+pMjtbdDxFCI0Law3PCAo+W87Gal4YPG8EXMt8otTz9D46GOFJvmewEVqPBpVTezWpuR967S0IeNfHGPvtjYA/oIlUhFCNeZJay4gwOdDOfaPHr05AYQ8ySR70QOdGMcXKVq0wd4IOekTnksbe/yqZCoa4+Ts8hc58o5xra6NmbJEpCGaBCXZFX6maSkuBGMa2n8cFWNOXxb8eCUJWjAofMvs+d2ZWpVaOIThIZYIffx+aJ2/tZvdLzVToDe29NMqyazLlAvxZpX0Id1/DwjeElCkyUujGhIkWR1WaZ9+d6DUajG2IoPB3Tgx74Uf/9+N4Vo8XzI5L0NUvkwsipiV2mP77RY8yjHu+Q/0wZV1JvxfXQWjxu9dPyryLrFDg4em6U423anWm0nAM/yYUVYl8XZjK/smcVLyO2xSLguN+r3qe24mnfHe/VArKXT3SqyZSA7L00RDMrLfsDbDRM08dKnEtAiQ0DJvfIx3gzFG0vVxZgd4",
+                "tokens": 1472
+              }
+            }
+          ],
+          "modelMessageId": "4611f26c-a265-4de8-b89c-cb34118933c4",
+          "responseId": "9fe5780c-6217-470c-bfb5-6a31634c2700",
+          "sessionId": "76b9538b-0ee4-4d26-bb20-3d67386f373a",
+          "agentId": "github.copilot.workspace",
+          "command": "new"
+        },
+        "details": "GPT-5 mini • 1x"
+      },
+      "responseMarkdownInfo": [],
+      "followups": [],
+      "modelState": {
+        "value": 1,
+        "completedAt": 1768065202913
+      },
+      "slashCommand": {
+        "name": "new",
+        "description": "Scaffold code for a new file or project in a workspace",
+        "sampleRequest": "Create a RESTful API server using typescript",
+        "isSticky": true,
+        "disambiguation": [
+          {
+            "category": "create_new_workspace_or_extension",
+            "description": "The user wants to create a complete Visual Studio Code workspace from scratch, such as a new application or a Visual Studio Code extension. Use this category only if the question relates to generating or creating new workspaces in Visual Studio Code. Do not use this category for updating existing code or generating sample code snippets",
+            "examples": [
+              "Scaffold a Node server.",
+              "Create a sample project which uses the fileSystemProvider API.",
+              "react application"
+            ]
+          }
+        ]
+      },
+      "contentReferences": [],
+      "codeCitations": [],
+      "timeSpentWaiting": 0
+    },
+    {
+      "requestId": "request_de0c1746-7c54-4aee-a345-674c732db16c",
+      "message": {
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 63
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 64
+            },
+            "text": "unzip ~/Downloads/flutter_macos_3.29.3-stable.zip -d ~/develop/",
+            "kind": "text"
+          }
+        ],
+        "text": "unzip ~/Downloads/flutter_macos_3.29.3-stable.zip -d ~/develop/"
+      },
+      "variableData": {
+        "variables": []
+      },
+      "response": [
+        {
+          "kind": "mcpServersStarting",
+          "didStartServerIds": []
+        },
+        {
+          "kind": "thinking",
+          "value": "**Following developer instructions**\n\nI need to respond as GitHub Copilot, mentioning \"model GPT-5 mini\" if asked. The user issued a shell command likely related to running unzip. I can guide how to do something in the terminal, explain results, or suggest fixes. I’ll keep answers short and impersonal, using Markdown and code blocks for formatting. For Mac, I might suggest running the unzip command, confirming file and directory existence, using mkdir -p, and possibly adjusting the PATH for flutter/bin.",
+          "id": "lu+2TeGYLNmiu+23L9//9+Er/p/sG9e2p7YEV+MKxmXLZvAQ900vkm4mkVVKYig+v3f8UNOtonuJhW57/lCLHKqGNX4zIJoYb7YP7G5aU/2Ejrpjw5jUChGv3CyALLJ71aPur94Y77iX1SgCzbA/cRU1ddc3dB3ydUuVy2QEy5xvHtwWUqt0WKgnQ71TqOudQrpNSzC9IFYJlpw/SJ9/G12cR0Eo57KVOHV2e7fDeMLoqMQC7NZsMlpA1LxrByC677kuyN53GwWdHzmQyR19nirAjZQ1euichp61h5jPkxy+4u2PsDCMGKF7r74aFIhMHFYKQltsSog5bipo/T3orCTAqh2m5gUA2UAlxdacjXRbRJwxbAecR2xhGVb8dbqhKCk9EAEu4n3m6/jwQ1YJhZ2EtGO+sU4="
+        },
+        {
+          "kind": "thinking",
+          "value": "",
+          "id": "sAuXa6mBJl1FhBCRmI50C/0EWogzuTNJWaS1Y3xXHkMReTJ9HQTdFvu/LechsG5D1TBvPWYpIpCd3bc+QFp7NPYNyFBSL4hSSMvWp7A474Yl0+sPHGYdy/fVC2nU7Aiaq2Hb6LFKINjPmzvU4A3BXmpwvi2kdRAu2jIwo0pVyQ5SfLkk2Ihkl2UbCaIgnA75vbOgt263YusMGt3Lm9KDHygH4nNwhagSUh5UvRBWKVGTreh+flClGyNUUpOQMSfTtr6gG+Bq3kgIT299EDHmIrpZCW60SnusnrvzA35rKpHDU2sWc5MsY/P3DN4XcrKR9NMB+indV4Ci+Xxear5Ev0a8wNLO2o8nNv2l2tSmEtrspwoVfW4LZoFYYMsZtzThVGjVMg7uXMpFNrSStcJ3T+RrZeXsSk0="
+        },
+        {
+          "kind": "thinking",
+          "value": "**Providing terminal instructions**\n\nI'm not explicitly asked for information about the model, but I should remember to mention I'm using the GPT-5 mini. For a concise response, I’ll instruct the user to run the unzip command in Terminal while ensuring that the destination directory exists. If needed, they can use sudo or the -o option to overwrite files. I should keep it brief, showing expected outputs, suggesting adding flutter/bin to the PATH, and including Mac-specific shell commands formatted in code blocks.",
+          "id": "ftlGOWCRPM7czc31uZ3a6XG/k1RHMj/ReaJ2t/0JNyB9Q5Dor505MCS3A/jJzb0ce2K9OuHc8pAofQ5m0yUFS/b24EUVjGFYLIFS+fZ4hMlgN/l0RpIm7NPfMg8s/cWou0AjWjj0dPvg5bLkEORd3xzEPVw66/6Jr3l4YAAs7qCa5oUYNj1k9cjkYafYx1S8yADy4mhAaWuSG1dnjoHPjrIHaNtTEbhCU+opMqnEULeyZnA19NiZEfiI9eXUMKfRd/SSWpz09Qhxpd0OJPhSBCbe6uElW5tSHtnav/+henuOFQj+1h0htBuw451iqajGJk1YncOW4lhuuvbMP3uC+KIVNGPZ9vie0jmq6g07y9NNlfrtgptyNthXF9Mg9la3FEyVde3CKE1399qALPK/l1aat1LJih4="
+        },
+        {
+          "kind": "thinking",
+          "value": "",
+          "id": "IJNxsPgjazw1u+BBies2Fpdf3k3LN/Ftv5oIZ7RY8YKoumxH1ygjsz/MUKR3DY3T5AawXNb421MhUve+s88wNygY0Iubysg3tDOJfxN2Jv0IoMPnjkQePJ3IgPCTYekrhoZxPaIxsAL7nYIIQyaviyTI0X/IdwLvJrJZjYe0xkXVri07ZdjcqZ6dI/Jg1ri4LS+utwSbvvEcsYk2FGpUC+BUcE9sAauXEDrtzkSmqcIeDr8u9OzNk1E80MFtq78/H3LheicAmV2KsvzlNqzFIFHfiQUqFm0x/1meuKAd58aLS7E1HR7khZmb1bLoPRpuhjBCmRTWiGSnMv2505bL5F4qzu8DdCkUMRoO5Yft17I2jKIGKTXosSMa3ibuBdFzxm6fft5oFdY9u1Y6d9YMNz1ZcxKUtlQ="
+        },
+        {
+          "kind": "thinking",
+          "value": "**Creating terminal command**\n\nI'll start with: \"Run this in Terminal (macOS):\" and then present the code block formatted in bash. \n\n````bash\n# create destination directory if needed\nmkdir -p /develop\n# unzip archive into /develop/\nunzip /Downloads/flutter_macos_3.29.3-stable.zip -d /develop/\n# add Flutter to PATH for current shell session\nexport PATH=\"$PATH:$HOME/develop/flutter/bin\"\n# verify install\nflutter --version\nflutter doctor\n````\n\nI’ll keep it concise with no extra commentary, ensuring clear usage of four backticks and minimal formatting per the dev instructions.",
+          "id": "2KTkuK4Ylw2rSM2SMgJ4h4tgr1qNm4f1lBAIOm62eU4O4NoR3jZdAPKwFsntRNOlPzE2N2PgTP54n5qBWjwkXmm7GQ5gt79BCHN3Af4iYH7m/a2NMKlJV8d1vOJUhYXIypJWqnJrj6Y0PZHbj6/XZR/qg+umNCyc4bQqKOf5y1okADXW4PvfHlD/SYPD1UnEFbsP0f2ebiE7DsyDH8HVKrBgjiHJ+p+g+hh9+Ldv5W/GbE6CiamMCHz3M+iS63Cf8QW36yOCDhSgRWQyU/0BwHa43191nb/IfWPErJMzHKXSh39kffbN4vGlYeDkqoRj2zQvHAm273hVSITINojFtBVGVQ1Lo7qI7aJ6v+4OZ5e7m8CEjECPxO0LzBUd0CA4WPQ20Helv9DZbvynPsgbhSCEQFIClKQ=",
+          "generatedTitle": "Followed developer instructions and created command"
+        },
+        {
+          "kind": "thinking",
+          "value": "",
+          "id": "72piX4pL1+xvL7t4CO6kts96ezuL0aMAL3M9BzOnPx5p98HAQUpIh6GI+wOVZTD3etosaz6YI4RqLqpWj38d+UZHfVqKOorDlDIsWNkala+RRE0K6FI9I+zQcfOK+hGOT31q6JTI6XDlEj/vIjNQMy2B+SrKdCQ08FE98nPNklEHFqJO9rmiHcWRqblNBNNkyTRWw7p1f8/XVRqLeSq8Od5al05EFEySRahSeNFzXAj3ewOIS1bAjvjG1XdSGU+doQxavGc98CB8cQHeC+87lSiFdflIoneYTgQ6Qai1USTRt+OUV1ktjs13nUxdmn8ahB9ndcYFjoty3Sw97lf4XLoyi0Lnw4gNfG6ZOYc5dOqKsmP5GvZ3a8UKEFJ7rfi/mCCw5unS1yKDlu8y/B00mK/Qv8BQH+8="
+        },
+        {
+          "kind": "thinking",
+          "value": "",
+          "id": "",
+          "metadata": {
+            "vscodeReasoningDone": true,
+            "stopReason": "text"
+          }
+        },
+        {
+          "value": "Run this in Terminal (macOS):\n\n````bash\n# ensure destination exists\nmkdir -p ~/develop\n\n# unzip archive into ~/develop/\nunzip ~/Downloads/flutter_macos_3.29.3-stable.zip -d ~/develop/\n\n# add Flutter to PATH for current session and verify\nexport PATH=\"$PATH:$HOME/develop/flutter/bin\"\nflutter --version\nflutter doctor\n````",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/Users/fengyaming/Documents/safety_app/",
+            "scheme": "file"
+          }
+        }
+      ],
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "extensionVersion": "0.36.0",
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.default",
+        "description": "Ask or edit in context",
+        "metadata": {
+          "themeIcon": {
+            "id": "copilot"
+          },
+          "hasFollowups": false,
+          "helpTextPrefix": "You can ask me general programming questions, or chat with the following participants which have specialized expertise and can perform actions:",
+          "helpTextPostfix": {
+            "value": "To have a great conversation, ask me questions as if I was a real programmer:\n\n* **Show me the code** you want to talk about by having the files open and selecting the most important lines.\n* **Make refinements** by asking me follow-up questions, adding clarifications, providing errors, etc.\n* **Review my suggested code** and tell me about issues or improvements, so I can iterate on it.\n\nYou can also ask me questions about your editor selection by [starting an inline chat session](command:inlineChat.start).\n\nLearn more about [GitHub Copilot](https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted) in [Visual Studio Code](https://code.visualstudio.com/docs/copilot/overview). Or explore the [Copilot walkthrough](command:github.copilot.open.walkthrough).",
+            "isTrusted": {
+              "enabledCommands": [
+                "inlineChat.start",
+                "github.copilot.open.walkthrough"
+              ]
+            },
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false,
+            "uris": {
+              "command:inlineChat.start": {
+                "$mid": 1,
+                "path": "inlineChat.start",
+                "scheme": "command"
+              },
+              "https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted": {
+                "$mid": 1,
+                "path": "/copilot/using-github-copilot/getting-started-with-github-copilot",
+                "scheme": "https",
+                "authority": "docs.github.com",
+                "query": "tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted"
+              },
+              "https://code.visualstudio.com/docs/copilot/overview": {
+                "$mid": 1,
+                "path": "/docs/copilot/overview",
+                "scheme": "https",
+                "authority": "code.visualstudio.com"
+              },
+              "command:github.copilot.open.walkthrough": {
+                "$mid": 1,
+                "path": "github.copilot.open.walkthrough",
+                "scheme": "command"
+              }
+            }
+          },
+          "supportIssueReporting": false
+        },
+        "name": "GitHubCopilot",
+        "fullName": "GitHub Copilot",
+        "isDefault": true,
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "ask"
+        ],
+        "slashCommands": [],
+        "disambiguation": [
+          {
+            "category": "generate_code_sample",
+            "description": "The user wants to generate code snippets without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Write an example of computing a SHA256 hash."
+            ]
+          },
+          {
+            "category": "add_feature_to_file",
+            "description": "The user wants to change code in a file that is provided in their request, without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Add a refresh button to the table widget."
+            ]
+          },
+          {
+            "category": "question_about_specific_files",
+            "description": "The user has a question about a specific file or code snippet that they have provided as part of their query, and the question does not require additional workspace context to answer.",
+            "examples": [
+              "What does this file do?"
+            ]
+          }
+        ]
+      },
+      "timestamp": 1768069835679,
+      "modelId": "copilot/gpt-5-mini",
+      "responseId": "response_0e80ed6a-8f25-49e2-9516-6adc49b6b8df",
+      "result": {
+        "timings": {
+          "firstProgress": 9994,
+          "totalElapsed": 10418
+        },
+        "metadata": {
+          "codeBlocks": [
+            {
+              "code": "# ensure destination exists\nmkdir -p ~/develop\n\n# unzip archive into ~/develop/\nunzip ~/Downloads/flutter_macos_3.29.3-stable.zip -d ~/develop/\n\n# add Flutter to PATH for current session and verify\nexport PATH=\"$PATH:$HOME/develop/flutter/bin\"\nflutter --version\nflutter doctor\n",
+              "language": "bash",
+              "markdownBeforeBlock": "Run this in Terminal (macOS):\n\n"
+            }
+          ],
+          "toolCallRounds": [
+            {
+              "response": "Run this in Terminal (macOS):\n\n````bash\n# ensure destination exists\nmkdir -p ~/develop\n\n# unzip archive into ~/develop/\nunzip ~/Downloads/flutter_macos_3.29.3-stable.zip -d ~/develop/\n\n# add Flutter to PATH for current session and verify\nexport PATH=\"$PATH:$HOME/develop/flutter/bin\"\nflutter --version\nflutter doctor\n````",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "ba734d3c-5e9b-48ce-8c24-8d510915c814",
+              "statefulMarker": "Abz5CVnq+dcljulwhrY+X7vq621SJtEZ3YXI/fsUrYOH692azhjaZ8XZpRhU7DITOGG8tlXFoBG3MPtuIFJZ2j3XIrLrhENtbcOttDt2L6FBD+C8+cjEjhtz0Yv84Y6uwXYvoPNIgeclmKP+GN+IJNmQK7jNqWJHkUTcRnW60w2Z6Ui+7hasVSspryMBh87T9xTsIpvZNOly0EYmUbZ3G0G39VLk3DB0g/f9IOBgyxb8viP/NsOwnk+Tieu+jhvUZlvxfp1kSZO3vkj3Lp2kziYLHfZ63VCLC511R5YPOBZnFZ0wzb3ZjoDxrQL9lCKQN9WgR4VHxU76om8gXjnpLWyaVNJc3LCTYLXVwRVoh7oDeWWvIXJtmZB7ME32xGOPH8qn4mf++L8AaSwnsxaFDVM4u8gIos6dXg==",
+              "thinking": {
+                "id": "nzyvXVym1yWD3BbvadQFGAWTclUbEw5ATQbroSW+HuXoOwUFgVL49pAZReG7TzPgsmapRRTndWqy2he1RpGeAA3ax9NJQJPTR+LO6RGSRDy6hJBJ6YJRIQWcC/pflJ95zV6ddUfD252Fk/LbplqVzu2Kn3MDIFDxcnSdA8csU7E++EBMrASmukOXq80lUm3xV4tEqO0glweWbC1JGVlj34IUvhHHUIGzx1isfufniDBLdcikyJX+dnBN/7SXNvPZjxMsUZkbLeTAs8lVhQthSnDxJyAfbjEgVwmONCPIWxQ7CAF2T6ntX6bOwyIBncPo2wVdihSc4T+/KDREtKlibvPkd815rW4EocVbl+VOnLE+ujTBNEB0w6BT8lQKCpiJ8Mth7zt+mwII5JLZwS29rYevZosCCy0=",
+                "text": "**Following developer instructions**\n\nI need to respond as GitHub Copilot, mentioning \"model GPT-5 mini\" if asked. The user issued a shell command likely related to running unzip. I can guide how to do something in the terminal, explain results, or suggest fixes. I’ll keep answers short and impersonal, using Markdown and code blocks for formatting. For Mac, I might suggest running the unzip command, confirming file and directory existence, using mkdir -p, and possibly adjusting the PATH for flutter/bin.**Providing terminal instructions**\n\nI'm not explicitly asked for information about the model, but I should remember to mention I'm using the GPT-5 mini. For a concise response, I’ll instruct the user to run the unzip command in Terminal while ensuring that the destination directory exists. If needed, they can use sudo or the -o option to overwrite files. I should keep it brief, showing expected outputs, suggesting adding flutter/bin to the PATH, and including Mac-specific shell commands formatted in code blocks.**Creating terminal command**\n\nI'll start with: \"Run this in Terminal (macOS):\" and then present the code block formatted in bash. \n\n````bash\n# create destination directory if needed\nmkdir -p /develop\n# unzip archive into /develop/\nunzip /Downloads/flutter_macos_3.29.3-stable.zip -d /develop/\n# add Flutter to PATH for current shell session\nexport PATH=\"$PATH:$HOME/develop/flutter/bin\"\n# verify install\nflutter --version\nflutter doctor\n````\n\nI’ll keep it concise with no extra commentary, ensuring clear usage of four backticks and minimal formatting per the dev instructions.",
+                "encrypted": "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",
+                "tokens": 512
+              }
+            }
+          ],
+          "modelMessageId": "eb779fcb-a7f7-4454-b56b-f8e732f80597",
+          "responseId": "3bbe40b3-cfa6-4334-8d66-ccafa84f5f1a",
+          "sessionId": "76b9538b-0ee4-4d26-bb20-3d67386f373a",
+          "agentId": "github.copilot.default"
+        },
+        "details": "GPT-5 mini • 1x"
+      },
+      "followups": [],
+      "modelState": {
+        "value": 1,
+        "completedAt": 1768069849419
+      },
+      "contentReferences": [],
+      "codeCitations": [],
+      "timeSpentWaiting": 0
+    },
+    {
+      "requestId": "request_ef4e2543-0847-4e0e-a196-77e95eaf004a",
+      "message": {
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 45
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 46
+            },
+            "text": "export PATH=\"$HOME/develop/flutter/bin:$PATH\"",
+            "kind": "text"
+          }
+        ],
+        "text": "export PATH=\"$HOME/develop/flutter/bin:$PATH\""
+      },
+      "variableData": {
+        "variables": []
+      },
+      "response": [
+        {
+          "kind": "mcpServersStarting",
+          "didStartServerIds": []
+        },
+        {
+          "kind": "progressMessage",
+          "content": {
+            "value": "Refining question to improve search accuracy.",
+            "uris": {}
+          }
+        },
+        {
+          "kind": "progressMessage",
+          "content": {
+            "value": "Searching command and setting index....",
+            "uris": {}
+          }
+        },
+        {
+          "value": "1. Add the export to your zsh config:\n   - Run: echo 'export PATH=\"$HOME/develop/flutter/bin:$PATH\"' >> ~/.zshrc\n2. Apply it:\n   - Run: source ~/.zshrc (or restart Terminal / VS Code).\n3. (Optional) Ensure VS Code's integrated terminal sees it by adding a per-app env setting.\n\n",
+          "supportThemeIcons": false,
+          "supportHtml": false
+        },
+        {
+          "kind": "command",
+          "command": {
+            "$ident": "workbench.action.openSettings /3",
+            "id": "__vscbdf7dfc6-891b-49c1-80d2-887eec205022",
+            "title": "Show in Settings Editor",
+            "arguments": [
+              "workbench.action.openSettings /3"
+            ]
+          }
+        }
+      ],
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "extensionVersion": "0.36.0",
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.vscode",
+        "description": "Ask questions about VS Code",
+        "when": "!github.copilot.interactiveSession.disabled",
+        "metadata": {
+          "sampleRequest": "What is the command to open the integrated terminal?",
+          "themeIcon": {
+            "id": "vscode"
+          },
+          "hasFollowups": false,
+          "supportIssueReporting": false
+        },
+        "name": "vscode",
+        "fullName": "VS Code",
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "agent",
+          "ask",
+          "edit"
+        ],
+        "slashCommands": [
+          {
+            "name": "search",
+            "description": "Generate query parameters for workspace search",
+            "sampleRequest": "Search for 'foo' in all files under my 'src' directory"
+          }
+        ],
+        "disambiguation": [
+          {
+            "category": "vscode_configuration_questions",
+            "description": "The user wants to learn about, use, or configure the Visual Studio Code. Use this category if the users question is specifically about commands, settings, keybindings, extensions and other features available in Visual Studio Code. Do not use this category to answer questions about generating code or creating new projects including Visual Studio Code extensions.",
+            "examples": [
+              "Switch to light mode.",
+              "Keyboard shortcut to toggle terminal visibility.",
+              "Settings to enable minimap.",
+              "Whats new in the latest release?"
+            ]
+          },
+          {
+            "category": "configure_python_environment",
+            "description": "The user wants to set up their Python environment.",
+            "examples": [
+              "Create a virtual environment for my project."
+            ]
+          }
+        ]
+      },
+      "timestamp": 1768070117028,
+      "modelId": "copilot/gpt-5-mini",
+      "responseId": "response_469c2a4e-12da-4b5d-b67d-054218c01aec",
+      "result": {
+        "timings": {
+          "firstProgress": 25512,
+          "totalElapsed": 26110
+        },
+        "metadata": {
+          "codeBlocks": [],
+          "toolCallRounds": [
+            {
+              "response": "1. Add the export to your zsh config:\n   - Run: echo 'export PATH=\"$HOME/develop/flutter/bin:$PATH\"' >> ~/.zshrc\n2. Apply it:\n   - Run: source ~/.zshrc (or restart Terminal / VS Code).\n3. (Optional) Ensure VS Code's integrated terminal sees it by adding a per-app env setting.\n\n```json\n[\n\t{\n\t\t\"type\": \"setting\",\n\t\t\"details\": {\n\t\t\t\"key\": \"terminal.integrated.env.osx\",\n\t\t\t\"value\": \"{\\\"PATH\\\":\\\"$HOME/develop/flutter/bin:${env:PATH}\\\"}\"\n\t\t}\n\t}\n]\n```",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "d9a50c86-6272-4085-8a31-710e9c069d33",
+              "statefulMarker": "EL6LyqEZMgVRgDPwxDlZ1U8G3cxGmNsOq4BJHb1r5LAzen5YiWAykTjMljjE1M++u9uLVKNpHTdwlmDED8I8B8QeS1AEiKhZwHJll6wmOd+2yiZWDibLiZ9eLD2KmXr2ehTRvYqz8L8rfVEiRZ8KxByx1GIeif6DKg2Z8cdgHuU2Arz1Rs16otC26Q8yWIa4GtpQH6iPFuAehhJFXNJO4uEIzF8mIT/SaaOjEGTbvWA1yZmj8iqbclW6SpIfO8nKnijvkmgLJCSvHXIp4gRfX89HLft6moYmghkWW0DdBBbyedyHLe5WpxNuUXLF8at/Te619tG+iLZGyhWC2gNUYM0YF4PVvsy5aQ5qoe4so+txlww7yiOVs0yxZ+cVey10RrzX9s30Qqo2uw1PeLXJC6SVUSKnli8Ysw==",
+              "thinking": {
+                "id": "Kpz8MisY1eD7RRCXEeMkwAFkVOyFsITJW2yu3nm50YBjWOB6DAnBf5lCCOJbXQVZE+pqHqG4rDEsPcDAxzut3DHzFE5dX/yvMqgOk6ctPgITJtZxZclrEf43kZpKHVt4GjANBz+lPQpthZnkOJrziG8+ypXmjFmV5iLarQmntksn2hKvXFSzSeU0UEZ4HazRlJQQ6Px3vt2tbojhUurIiKvtKEHWYAejt61s6RzKdm0I6QMzZOc03crmMRrn9W4McedaINrkvSbZbM2DENcWM6eqn74iRQaXJ1IC0kdItJY2WxmCYSFGb9ObWeJ7P6T8vOGc2Y6c0/XIoDVOLHzhiGdAbmHljuWv9P4hhY9un7QbwWF7vC7mhjU7ukd1E8xZTZk37XV1WNUsbS3HOJGCZfGO3ShfbJQ=",
+                "text": "**Clarifying JSON settings**\n\nI'm planning to create numbered steps, followed by a JSON code block that includes two settings. One will be for `terminal.integrated.env.osx` with a key and value. The value seems to need to be a string representing a JSON object. The examples show plain strings for numeric types, but for object types, maybe I should use a JSON-encoded string. I'll format the `value` as `\"{\\\"PATH\\\":\\\"$HOME/develop/flutter/bin:${env:PATH}\\\"}\"`. It feels a bit odd, but I think it aligns with the template's requirement!**Structuring macOS setup steps**\n\nI need to ensure that I'm focusing on mac-specific configurations using zsh. First, I'll outline the steps. Step 1 is to add the export line to my /.zshrc with the command: `echo 'export PATH=\"$HOME/develop/flutter/bin:$PATH\"' >> /.zshrc`. Step 2 is to source the file or restart the terminal to apply changes. Step 3 is optional: add a VS Code setting for the integrated terminal by including `terminal.integrated.env.osx` in the JSON block to reflect the new PATH. I’ll keep it minimal and follow the template.**Preparing final setup message**\n\nI'm ready to wrap up and present the final answer. I need to keep it concise, ensuring clarity. Here’s a JSON block example for `terminal.integrated.env.osx` that includes the correctly escaped double quotes:\n\n```json\n[\n    {\n        \"type\":\"setting\",\n        \"details\":{\n            \"key\":\"terminal.integrated.env.osx\",\n            \"value\":\"{\\\"PATH\\\":\\\"$HOME/develop/flutter/bin:${env:PATH}\\\"}\"\n        }\n    }\n]\n```\n\nNow, for the steps: \n\n1. Add the export line to /.zshrc: `echo 'export PATH=\"$HOME/develop/flutter/bin:$PATH\"' >> /.zshrc`.\n2. Source the file with: `source /.zshrc` or restart the terminal.\n3. Optionally, set the VS Code setting for `terminal.integrated.env.osx` as shown above and restart VS Code to see the changes.",
+                "encrypted": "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",
+                "tokens": 1216
+              }
+            }
+          ],
+          "modelMessageId": "e0230eb2-0144-4198-9f60-99fb113b3ac2",
+          "responseId": "81c9cada-2b90-420b-8d93-4232d6a00ae8",
+          "sessionId": "af913492-00ac-4c7d-9ae3-a639172f2386",
+          "agentId": "github.copilot.vscode"
+        },
+        "details": "GPT-5 mini • 1x"
+      },
+      "followups": [],
+      "modelState": {
+        "value": 1,
+        "completedAt": 1768070144609
+      },
+      "contentReferences": [],
+      "codeCitations": [],
+      "timeSpentWaiting": 0
+    }
+  ],
+  "sessionId": "ad8a59f2-8470-4609-9caa-c324098b2d9a",
+  "creationDate": 1768064757299,
+  "lastMessageDate": 1768070117029,
+  "customTitle": "Creating a Flutter Safety App Project",
+  "hasPendingEdits": false,
+  "inputState": {
+    "contrib": {
+      "chatDynamicVariableModel": []
+    },
+    "attachments": [],
+    "mode": {
+      "id": "ask",
+      "kind": "ask"
+    },
+    "selectedModel": {
+      "identifier": "copilot/gpt-5-mini",
+      "metadata": {
+        "extension": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "id": "gpt-5-mini",
+        "vendor": "copilot",
+        "name": "GPT-5 mini",
+        "family": "gpt-5-mini",
+        "detail": "1x",
+        "tooltip": "GPT-5 mini (gpt-5-mini) is counted at a 1x rate.",
+        "version": "gpt-5-mini",
+        "maxInputTokens": 127805,
+        "maxOutputTokens": 64000,
+        "auth": {
+          "providerLabel": "GitHub Copilot Chat",
+          "accountLabel": "fenghao989-rgb"
+        },
+        "isDefault": true,
+        "isUserSelectable": true,
+        "modelPickerCategory": {
+          "label": "Copilot Models",
+          "order": 0
+        },
+        "capabilities": {
+          "vision": true,
+          "toolCalling": true,
+          "agentMode": true
+        }
+      }
+    },
+    "inputText": "",
+    "selections": [
+      {
+        "startLineNumber": 1,
+        "startColumn": 1,
+        "endLineNumber": 1,
+        "endColumn": 1,
+        "selectionStartLineNumber": 1,
+        "selectionStartColumn": 1,
+        "positionLineNumber": 1,
+        "positionColumn": 1
+      }
+    ]
+  }
+}

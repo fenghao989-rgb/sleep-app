@@ -1,0 +1,5 @@
+{
+  "key_id": "YOUR_KEY_ID_HERE",
+  "issuer_id": "YOUR_ISSUER_ID_HERE",
+  "key": "-----BEGIN PRIVATE KEY-----\n...PASTE YOUR .p8 PRIVATE KEY CONTENT HERE...\n-----END PRIVATE KEY-----\n"
+}

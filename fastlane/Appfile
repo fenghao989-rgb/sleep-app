@@ -1,0 +1,4 @@
+app_identifier("com.fengyaming.huanzaima") # Bundle ID
+itunes_platform("ios")
+
+## Note: Provide API key via CLI `--api_key_path` when running fastlane to avoid hardcoding.

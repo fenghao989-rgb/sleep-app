@@ -24,6 +24,8 @@ Response jsonErr(int code, String msg) => Response(code, body: jsonEncode({'erro
 void main(List<String> args) async {
   final router = Router();
 
+  router.get('/', (Request req) => Response.ok('Sleep App backend is running.', headers: {'content-type': 'text/plain'}));
+
   router.get('/health', (Request req) => jsonOk({'ok': true}));
 
   router.post('/invites', (Request req) async {
@@ -87,7 +89,7 @@ void main(List<String> args) async {
   final handler = const Pipeline()
       .addMiddleware(logRequests())
       .addMiddleware(corsHeaders())
-      .addHandler(router);
+      .addHandler(router.call);
 
   final port = int.tryParse(Platform.environment['PORT'] ?? '3000') ?? 3000;
   final server = await serve(handler, InternetAddress.anyIPv4, port);

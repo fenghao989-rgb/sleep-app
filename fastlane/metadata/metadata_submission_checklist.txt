@@ -1,0 +1,41 @@
+App Store Connect Metadata Submission Checklist
+
+Required fields (fill these in the App Store Connect web console):
+
+- App Name (Primary Language: English): Safe5
+- Bundle ID: (check Xcode project, e.g., com.example.safe5)
+- Primary Language: English (en-US)
+- Subtitle / Short Description (en-US): Sleep tracker and emergency guard with location alerts.
+- Promotional Text: (optional)
+- Description (en-US): Safe5 helps users record and monitor sleep and emergency guard data with quick access to safety features.
+- What's New (en-US): Latest release: bug fixes and stability improvements.
+- Keywords: (suggested) sleep,tracker,emergency,safety,guard
+- Support URL: https://yourdomain.com/support  (replace with your URL)
+- Marketing URL: https://yourdomain.com  (replace with your URL)
+- Privacy Policy URL: https://yourdomain.com/privacy (replace with hosted policy)
+- App Icon: already uploaded via assets (.appiconset) — ensure App Store Connect shows no alpha channel
+- Screenshots: provide per-device (iPhone 6.7", 6.5", 5.5", iPad) as needed
+- Build: select the uploaded build (uploaded via Transporter)
+- Age Rating: set appropriately
+- Categories: Primary: Health & Fitness (or Utilities)
+- App Review Information: contact info and demo account (if needed)
+
+Localized metadata present in `fastlane/metadata/`:
+- zh-Hans (Simplified Chinese): description and whats_new
+- ja (Japanese): description
+- de-DE (German): description
+- es-ES (Spanish): description
+
+Optional actions in App Store Connect:
+- Complete App Privacy (Data Safety) questionnaire
+- Set Pricing & Availability
+- Submit for Review and choose release method (Manual/Automatic)
+
+Instructions:
+1. Open App Store Connect → My Apps → Select your app.
+2. Go to the "App Store" tab → "iOS App" (or platform) → Fill in the fields above for the version you want to submit.
+3. Select the uploaded build in the "Build" section.
+4. Complete the App Privacy questionnaire under the "App Privacy" section.
+5. Click "Submit for Review" when ready.
+
+If you want, I can paste each localized field into the web UI for you or continue trying `fastlane deliver` if you prefer automation.

@@ -1,0 +1,9 @@
+## Provide the App Store Connect API key via the CLI option `--api_key_path`
+## or set the environment variable FASTLANE_APPLE_APPLICATION_SPECIFIC_KEY
+## to a path to a JSON file containing { key_id, issuer_id, key }.
+## This prevents hardcoding private keys in the repo.
+
+skip_screenshots(true)
+skip_metadata(false)
+submit_for_review(true)
+automatic_release(true)

@@ -41,7 +41,7 @@ class _SleepPageState extends State<SleepPage> {
   final AudioPlayer _player = AudioPlayer();
   int _selectedSong = 0;
   bool _isLoadingSong = false;
-  double _targetVolume = 0.6;
+  final double _targetVolume = 0.6;
 
   // 定时停止
   bool _timerEnabled = true;

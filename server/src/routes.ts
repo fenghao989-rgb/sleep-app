@@ -1,6 +1,7 @@
 import { Router } from 'express';
 import { createClient } from '@supabase/supabase-js';
 import { v4 as uuidv4 } from 'uuid';
+import nodemailer from 'nodemailer';
 
 const router = Router();
 
@@ -147,3 +148,61 @@ router.post('/status', async (req, res) => {
 });
 
 export { router };
+
+// POST /alerts -> send email alerts (supports optional base64 attachments)
+router.post('/alerts', async (req, res) => {
+  try {
+    const to = String(req.body?.to || '');
+    const subject = String(req.body?.subject || '紧急通知');
+    const message = String(req.body?.message || '');
+    const attachments = Array.isArray(req.body?.attachments) ? req.body.attachments : [];
+
+    if (!to || !message) return res.status(400).json({ error: 'missing_to_or_message' });
+
+    // 构建 nodemailer transporter
+    const host = process.env.SMTP_HOST;
+    const port = process.env.SMTP_PORT ? Number(process.env.SMTP_PORT) : undefined;
+    const user = process.env.SMTP_USER;
+    const pass = process.env.SMTP_PASS;
+    const from = process.env.FROM_EMAIL || user || `no-reply@localhost`;
+
+    let info: any = null;
+
+    if (host && port && user && pass) {
+      const transporter = nodemailer.createTransport({
+        host,
+        port,
+        secure: port === 465,
+        auth: { user, pass },
+      });
+
+      const mailOptions: any = {
+        from,
+        to,
+        subject,
+        text: message,
+        html: `<pre>${message}</pre>`,
+      };
+
+      if (attachments.length > 0) {
+        mailOptions.attachments = attachments.map((a: any, idx: number) => {
+          const filename = a.filename || `attachment_${idx}`;
+          const content = a.contentBase64 ? Buffer.from(a.contentBase64, 'base64') : undefined;
+          return content ? { filename, content } : { filename };
+        });
+      }
+
+      info = await transporter.sendMail(mailOptions);
+    } else {
+      // 无 SMTP 配置时仅记录并返回 OK（方便本地或测试环境）
+      console.log('[alerts] SMTP not configured, would send to:', to, 'subject:', subject, 'message:', message);
+      if (attachments.length) console.log('[alerts] attachments:', attachments.map((a: any) => a.filename || 'unnamed'));
+      info = { mocked: true };
+    }
+
+    res.json({ ok: true, info });
+  } catch (e: any) {
+    console.error('[alerts] error', e);
+    res.status(500).json({ error: e.message });
+  }
+});

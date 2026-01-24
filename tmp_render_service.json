@@ -1,0 +1,1 @@
+{"type":"web_service","name":"sleep-app-backend","repo":"https://github.com/fenghao989-rgb/sleep-app.git","branch":"main","env":"docker","plan":"free","dockerfilePath":"server_dart/Dockerfile","rootDir":".","autoDeploy":true,"healthCheckPath":"/health","envVars":[{"key":"PORT","value":"3000","sync":false},{"key":"PUBLIC_BASE_URL","value":"","sync":false}]}
